@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Users</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Add user</h2>
+
+  <form id="userForm">
+    <input type="text" id="name" placeholder="Name">
+    <input type="email" id="email" placeholder="Email">
+    <input type="number" id="age" placeholder="Age">
+    <input type="color" id="color">
+    <button type="submit">Add</button>
+  </form>
+
+  <div class="controls">
+    <input type="text" id="search" placeholder="Search...">
+    <button id="sortName">Search by name</button>
+    <button id="sortAge">Search by age</button>
+  </div>
+
+  <h3>Users (<span id="count">0</span>)</h3>
+
+<table id="userTable">
+  <tr>
+    <thead>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Age</th>
+    <th>Color</th>
+    <th>Action</th>
+    </thead>
+  </tr>
+
+</table>
+
+  <script src="script.js"></script>
+</body>
+</html>
